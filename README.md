@@ -10,7 +10,8 @@
 
 本文档系统介绍 OpenAI Codex 桌面端的产品定位、安装配置、核心功能及进阶用法，面向首次接触 Codex 的用户。
 
-![[Gemini_Generated_Image_z6iirwz6iirwz6ii.png]]
+<img width="1380" height="752" alt="Clipboard_Screenshot_1782735708" src="https://github.com/user-attachments/assets/c35f61e4-7e41-48af-9ea1-65d515440bf9" />
+
 
 ---
 
@@ -29,7 +30,8 @@ Codex 与 ChatGPT 的核心差异在于定位：
 
 Codex 提供三种使用方式：
 
-![[Clipboard_Screenshot_1782393167.png]]
+<img width="2880" height="1624" alt="Clipboard_Screenshot_1782735731" src="https://github.com/user-attachments/assets/2de80fd2-1739-4ff4-a249-bcb0e4c2413a" />
+
 
 ### 1.3 桌面端与 CLI 的关系
 
@@ -39,7 +41,8 @@ Codex CLI 与桌面端共享同一套引擎、配置和账号体系。桌面端�
 
 桌面端是 Codex 功能最完整的形态，提供以下六项核心能力：
 
-![[Gemini_Generated_Image_f8o8ymf8o8ymf8o8.png]]
+<img width="1372" height="768" alt="Clipboard_Screenshot_1782735742" src="https://github.com/user-attachments/assets/7c039f90-1c39-4bff-8a93-09cae7526d17" />
+
 
 ---
 
